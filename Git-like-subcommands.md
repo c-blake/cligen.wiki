@@ -4,7 +4,7 @@ Here's an example where the app has subcommands **sub1** and **sub2**.
 
 - Assign a separate proc for each subcommand.
   -  Name the proc with the name you want to give to the subcommand (this is not necessary, but suggesting this for simplicity of this example).
-- Pass the "subcommand proc" identifiers or symbols to the `dispathMulti`.
+- Pass the "subcommand proc" identifiers or symbols to the `dispatchMulti`.
 
 ```nim
 import std/[strformat]
