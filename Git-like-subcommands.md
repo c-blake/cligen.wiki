@@ -29,36 +29,28 @@ Here are some ways in which this CLI app will work with subcommands:
 
 ```
 > ./t one --foo
-args = @[]
-foo = true
+args = @[] foo = true
 
 > ./t one --foo:true  
-args = @[]
-foo = true
+args = @[] foo = true
 
 > ./t one -f:false 
-args = @[]
-foo = false
+args = @[] foo = false
 
 > ./t o --fo:off
-args = @[]
-foo = false
+args = @[] foo = false
 
 > ./t one abc def -f
-args = @["abc", "def"]
-foo = true
+args = @["abc", "def"] foo = true
 
 > ./t two
-boolS = true
-intS = 123
+boolS = true intS = 123
 
 > ./t two -b:false
-boolS = false
-intS = 123
+boolS = false intS = 123
 
 > ./t two -i:999 -b
-boolS = false
-intS = 999
+boolS = false intS = 999
 ```
 
 [1]: http://c-blake.github.io/cligen/cligen.html#dispatchMulti.m%2Cvarargs%5Buntyped%5D
