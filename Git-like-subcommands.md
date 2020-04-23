@@ -46,6 +46,10 @@ foo = true
 args = @[]
 foo = false
 
+> ./t sub1 abc def -f
+args = @["abc", "def"]
+foo = true
+
 > ./t sub2
 boolS = true
 intS = 123
