@@ -31,7 +31,8 @@ when isMainModule:
 
 Let's name the above file `t.nim`. On Unix systems, on compiling it, you'll get an executable named **t**.
 
-Here are some ways in which subcommands can 
+Here are some ways in which this CLI app will work with subcommands:
+
 ```
 ./t sub1 --foo
 ./t sub1 --foo:true  # same as above
