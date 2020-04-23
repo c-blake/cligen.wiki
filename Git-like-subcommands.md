@@ -34,13 +34,29 @@ Let's name the above file `t.nim`. On Unix systems, on compiling it, you'll get 
 Here are some ways in which this CLI app will work with subcommands:
 
 ```
-./t sub1 --foo
-./t sub1 --foo:true  # same as above
-./t sub1 -f:false
+> ./t sub1 --foo
+args = @[]
+foo = true
 
-./t sub2
-./t sub2 -b:false
-./t sub2 -i:999 -b
+> ./t sub1 --foo:true  
+args = @[]
+foo = true
+
+> ./t sub1 -f:false 
+args = @[]
+foo = false
+
+> ./t sub2
+boolS = true
+intS = 123
+
+> ./t sub2 -b:false
+boolS = false
+intS = 123
+
+> ./t sub2 -i:999 -b
+boolS = false
+intS = 999
 ```
 
 [1]: http://c-blake.github.io/cligen/cligen.html#dispatchMulti.m%2Cvarargs%5Buntyped%5D
