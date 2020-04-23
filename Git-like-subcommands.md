@@ -51,6 +51,9 @@ boolS = false intS = 123
 
 > ./t two -i:999 -b
 boolS = false intS = 999
+
+> ./t tw -bi999
+boolS = false intS = 999
 ```
 
 [1]: http://c-blake.github.io/cligen/cligen.html#dispatchMulti.m%2Cvarargs%5Buntyped%5D
