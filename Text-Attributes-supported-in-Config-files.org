@@ -1,0 +1,44 @@
+#+title: Text Attributes supported in Config files
+
+~cligen~ supports multiple keywords for specifying text coloring and
+styling in the terminal (see [[https://en.wikipedia.org/wiki/ANSI_escape_code][ANSI escape codes]]) in the *[color]* section
+of its config files.
+
+- Regular colors :: Regular color keywords are in lower
+  case. Examples: ~black~, ~red~, ~green~, ~yellow~, ~blue~, ~purple~,
+  ~cyan~, ~white~
+- Bright bank colors :: Keywords for "bright bank" colors are in upper
+  case. Examples: ~BLACK~, ~RED~, ~GREEN~, ~YELLOW~, ~BLUE~, ~PURPLE~,
+  ~CYAN~, ~WHITE~
+- More colors :: 256-color or true color terminals like xterm and st
+  can also support 256-color xterm attrs in these formats:
+  - *[fb][0..23]* for F)ORE/B)ACKgrnd grey scale
+  - *[fb]RGB* where R, G, B are in 0..5
+  - *[fb]RRGGBB* with RR, GG, BB are in hexadecimal (true color)
+- Foreground vs Background :: By default, the color keywords specify
+  the foreground color. Prefixing those color keywords makes that a
+  background color specification. Example: ~on_red~ specifies red
+  background.
+- Styling :: The styling keywords can be used alone or in combination
+  with the color keywords. Supported keywords: ~bold~, ~faint~,
+  ~italic~, ~underline~, ~inverse~, ~struck~, ~blink~ (slow blink),
+  ~BLINK~ (fast blink)
+- No color :: Use the ~NONE~ keyword to specify that no text
+  attributes (color or styling) should be applied.
+
+* Examples
+The cligen config variables in the *[color]* section can accept these
+text attribute keywords in multiple combinations. See some examples
+below:
+
+|-----------------+--------------------------|
+| Example         | Description              |
+|-----------------+--------------------------|
+| ~green~         | green foreground         |
+| ~on_CYAN~       | bright cyan background   |
+| ~YELLOW on_red~ | yellow on red background |
+| ~NONE~          | no colors or styling     |
+| ~bold red~      | bold red                 |
+|-----------------+--------------------------|
+* Example config files
+See [[https://github.com/c-blake/cligen/tree/master/configs][~configs/~]] directory in this repo.
