@@ -1,5 +1,5 @@
 Here is an example `${XDG_CONFIG_HOME:-$HOME/.config}/cligen/config`.
-You probably also want darkBG and lightBG in the same directory.
+You probably also want [darkBG](https://github.com/c-blake/cligen/wiki/darkBG) and [lightBG](https://github.com/c-blake/cligen/wiki/darkBG) in the same directory.
 ```toml
 # This is a Nim parsecfg config file
 #[include__lightBG]  # Default to lightBG [fg][hue|HUE] defs, but
