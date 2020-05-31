@@ -6,10 +6,10 @@
 #
 # This kind of linear ordering on color is more useful for things like sizes or
 # times that also have a natural order.
-
+#
 # black on_WHITE (fhue+ BHUE-).  Exchanged cases (fhueX BHUEX | FHUEX bhueX)
 # are high contrast while +- flips polarity for fg/bg.  So, the two grays are:
-# fhue- & FHUE+ (in order of contrast to bg) while fhue+=bhue+,FHUE-=BHUE-.
+# fhue- & FHUE+ (in order of contrast to bg) while fhue+ = bhue+,FHUE- = BHUE-.
 
 colors = "fhue- = white"
 colors = "fhue0 = purple"
