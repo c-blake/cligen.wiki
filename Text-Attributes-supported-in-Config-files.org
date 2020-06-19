@@ -22,7 +22,8 @@ of its config files.
 - Styling :: The styling keywords can be used alone or in combination
   with the color keywords. Supported keywords: ~bold~, ~faint~,
   ~italic~, ~underline~, ~inverse~, ~struck~, ~blink~ (slow blink),
-  ~BLINK~ (fast blink)
+  ~BLINK~ (fast blink);
+  These can all be prefixed by a minus sign (-) for the "turn-it-off attribute".  E.g. ~-bold~ turns off bold.
 - No color :: Use the ~NONE~ keyword to specify that no text
   attributes (color or styling) should be applied.
 
