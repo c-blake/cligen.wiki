@@ -14,6 +14,14 @@ command = bold
 #doc     = italic
 #args    = underline
 
+# How to render .rst/.md-like text style markup from `doc`/`help[param]`
+[render]
+singleStar = "italic     ; -italic"
+doubleStar = "bold       ; -bold"
+tripleStar = "bold italic; -bold -italic"
+singleBQuo = "underline  ; -underline"
+doubleBQuo = "inverse    ; -inverse"
+
 [layout]
 #rowSep  = "\n"   # Default is ""; "\n" => double-spaced
 colGap  = 1      # colors make tighter format more tolerable
