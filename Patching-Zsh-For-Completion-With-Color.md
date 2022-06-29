@@ -19,6 +19,6 @@ With that fix (I just toss this in my Gentoo `/etc/portage/patches/app-shells/zs
 #compdef dups dirq only fkindc
 _gnu_generic
 ```
-..and then say things like `dups --<TAB>` to (probably) get a nice completion list, maybe even with descriptive text after the option key names.  This can sometimes aid feature discoverability as much as the colorized help.  Of course, rather than patching the distribution `_gnu_generic`, you could also copy it to a `_cligen_dispatch`, make the above change, and just use that instead in your `#compdef`.
+..and then say things like `dups --<TAB>` to (probably) get a nice completion list, maybe even with descriptive text after the option key names.  This can sometimes aid feature discoverability as much as the colorized help.  Of course, rather than patching the distribution `_gnu_generic`, you could also copy the needed bits to be used by a `_cligen_dispatch`, make the above change, and just use that instead in your `#compdef`.
 
 Yes, it would be better to upstream something to Zsh that did not depend upon the [NO_COLOR](https://no-color.org/) convention cligen apps honor. { Let me know if you do that. :-)  The bash `complete -F _longopt` does not seem to require this, and shells like to compete with each other.  And color in terminals is pretty popular.  So, chances are high that a change like this would be accepted by the Zsh maintainers. }
