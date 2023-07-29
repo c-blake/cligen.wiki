@@ -20,7 +20,7 @@ of its config files.
   - *{fbu}RGB* where R, G, B are in 0..5
   - *{fbu}RRGGBB* with RR, GG, BB are in hexadecimal (true color)
   The 'u' is for the foreground color of underFoo pixels which some terminals like kitty allow setting seperately.
-- Color *scales* :: like [veridis](https://cran.r-project.org/web/packages/viridis/vignettes/intro-to-viridis.html)
+- Color *scales* :: like [[https://cran.r-project.org/web/packages/viridis/vignettes/intro-to-viridis.html][Veridis]]
   - {fbu}sNAME<0.0-1.0>[,..]: element of NAME: viridis hue[,s,v] wLen[,s,v] gray pm3d
   - only hue and wLen (waveLength) take optional saturation,value alterations
 - Styling :: The styling keywords can be used alone or in combination
