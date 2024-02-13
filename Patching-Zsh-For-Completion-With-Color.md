@@ -21,6 +21,6 @@ _gnu_generic
 ```
 ..and then say things like `dups --<TAB>` to (probably) get a nice completion list, maybe even with descriptive text after the option key names, but `dups -h` will still print a nicely colorized help table.  This can sometimes aid feature discoverability.
 
-Of course, rather than patching the distribution `_gnu_generic`, you could also copy the needed bits to be used by a `_cligen_dispatch`, make the above change, and just use that instead in your `#compdef`.
+Of course, rather than patching the distribution `_gnu_generic`, you could also copy the needed bits that define `_gnu_generic` to be used by a `_cligen_dispatch`, make the above change in this renamed copy, and just use that instead in your `#compdef`.
 
-{ Yes, it would be better to upstream something to Zsh that did not depend upon the [NO_COLOR](https://no-color.org/) convention `cligen` apps honor by default.  Let me know if you do that. :-)  The bash `complete -F _longopt` does not seem to require this, and shells like to compete with each other.  And color in terminals is pretty popular.  So, chances are high that a change like this would be accepted by the Zsh maintainers. }
+{ Yes, it would be better to upstream something to Zsh using the [NO_COLOR](https://no-color.org/) convention `cligen` apps honor by default.  Let me know if you do that. :-)  The bash `complete -F _longopt` does not seem to require this, and shells like to compete with each other.  And color in terminals is pretty popular.  So, chances are high that a change like this would be accepted by the Zsh maintainers. }
