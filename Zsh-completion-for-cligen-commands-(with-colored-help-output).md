@@ -24,7 +24,7 @@ autoload -Uz ~/.zsh/completers/_cligen
 zstyle ':completion:*::::' completer _expand _complete _cligen
 ```
 
-With this done and Zsh restarted, you should get a nice list of possible completions when typing `dups -<TAB>`, with `dups.nim` from `examples/`:
+With this done and Zsh restarted, you should get a nice list of possible completions when typing `dups -<TAB>`, with [`dups.nim`](https://github.com/c-blake/cligen/blob/master/examples/dups.nim) from [`examples/`](https://github.com/c-blake/cligen/tree/master/examples):
 ```
 dups -
 --brief    -b  -- bool    false do NOT print sets of dups
