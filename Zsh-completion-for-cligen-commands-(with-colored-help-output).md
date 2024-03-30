@@ -11,7 +11,13 @@ zstyle ':completion:*::::' completer _complete _ggnc # + others like _expand?
 
 We make use of setting the [NO_COLOR](https://no-color.org/) environment variable (supported by `cligen`) to disable the color escape sequences only in the context of the `_gnu_generic` call.
 
-With this done and Zsh restarted, you should get a nice list of possible completions when typing `dups -<TAB>`, with [`dups.nim`](https://github.com/c-blake/cligen/blob/master/examples/dups.nim) from [`examples/`](https://github.com/c-blake/cligen/tree/master/examples):
+While the above works and is quick to describe, it applies _gnu_generic fairly promiscuously which can be dangerous since `any-command --help` may not produce parsable output or even be safe to run. A more refined config would be a separate somewhere-in-FPATH file perhaps called `_cligen` looking like:
+```
+#compdef cols dirq dirt dups fkindc newest only rp rr
+NO_COLOR=1 _gnu_generic
+```
+
+With either setup & Zsh restarted, you should get a nice list of possible completions when typing `dups -<TAB>`, with [`dups.nim`](https://github.com/c-blake/cligen/blob/master/examples/dups.nim) from [`examples/`](https://github.com/c-blake/cligen/tree/master/examples):
 ```
 dups -
 --brief    -b  -- bool    false do NOT print sets of dups
